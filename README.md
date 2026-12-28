@@ -13,6 +13,7 @@ I work with production logs, application monitoring and SQL. I’m building on t
 | [Spring Boot Blog API](https://github.com/codewithdevanshh/spring-boot-blog-api) | Create a post, attach a comment and try an invalid title. | [Request validation](https://github.com/codewithdevanshh/spring-boot-blog-api/blob/master/src/main/java/com/dto/BlogDto.java), REST and MySQL |
 | [Engineering Portfolio](https://github.com/codewithdevanshh/devansh-portfolio) | Trace a change from a pull request to a Vite build. | [GitHub Actions](https://github.com/codewithdevanshh/devansh-portfolio/actions/workflows/build.yml), React and Vercel routing |
 | [iNotebook](https://github.com/codewithdevanshh/inotebook-mern) | Save a note, switch accounts and check which notes are visible. | [Ownership checks](https://github.com/codewithdevanshh/inotebook-mern/blob/main/backend/routes/notes.js), Express and MongoDB |
+| [CrimeAlert](https://github.com/codewithdevanshh/crimealert-portal) | Follow a fictional report from map selection to an officer’s status update. | React, Leaflet, [Spring Security](https://github.com/codewithdevanshh/crimealert-portal/blob/main/Backend/src/main/java/com/config/SecurityConfig.java) and MySQL |
 | [Training Video Library](https://github.com/codewithdevanshh/training-video-library) | Reload a lesson and resume from the saved timestamp. | [Playback events](https://github.com/codewithdevanshh/training-video-library/blob/master/frontend/src/pages/VideoPage.js), API routing and persistence |
 
 ## Cloud and operations
