@@ -1,26 +1,28 @@
-# Hi, I’m Devansh Mishra
+# Devansh Mishra
 
-**Project Engineer at Wipro · Cloud and DevOps**
+**Project Engineer at Wipro · Cloud & DevOps**
 
-I work with application monitoring, SQL and delivery workflows. My current focus is learning how to take an application from a local build to a repeatable deployment and understand what happens when it runs.
+I work with production logs, application monitoring and SQL. I’m building on that experience by learning how to automate builds, deploy services and troubleshoot them on Linux.
 
-[Portfolio source](https://github.com/codewithdevanshh/portfolio-v2) · [LinkedIn](https://www.linkedin.com/in/devanshhmishra/) · [Email](mailto:codewithdevanshh@gmail.com)
+[Portfolio code](https://github.com/codewithdevanshh/devansh-portfolio) · [LinkedIn](https://www.linkedin.com/in/devanshhmishra/) · [Email](mailto:codewithdevanshh@gmail.com)
 
-## Selected projects
+## Featured projects
 
-| Project | What it does | Where to start |
+| Project | What to try | Engineering focus |
 | --- | --- | --- |
-| [Blog and comments API](https://github.com/codewithdevanshh/spring-rest-capstone) | Create posts and attach comments using Java, Spring Boot and MySQL. | Follow a request from [controller](https://github.com/codewithdevanshh/spring-rest-capstone/blob/master/src/main/java/com/controller/BlogController.java) to service and JPA repository. |
-| [Engineering portfolio](https://github.com/codewithdevanshh/portfolio-v2) | A multilingual React site with routes for experience, projects and skills. | Inspect the [GitHub Actions build](https://github.com/codewithdevanshh/portfolio-v2/blob/main/.github/workflows/build.yml) and [hosting configuration](https://github.com/codewithdevanshh/portfolio-v2/blob/main/vercel.json). |
-| [iNotebook](https://github.com/codewithdevanshh/Note-Pad-Application) | Manage personal notes with a React client and an Express API. | See how [note routes](https://github.com/codewithdevanshh/Note-Pad-Application/blob/main/backend/routes/notes.js) check ownership before writes. |
-| [Video Library](https://github.com/codewithdevanshh/Video-Library) | Resume a training video from a timestamp saved in MongoDB. | Trace playback events through the [lesson page](https://github.com/codewithdevanshh/Video-Library/blob/master/frontend/src/pages/VideoPage.js). |
+| [Spring Boot Blog API](https://github.com/codewithdevanshh/spring-boot-blog-api) | Create a post, attach a comment and try an invalid title. | [Request validation](https://github.com/codewithdevanshh/spring-boot-blog-api/blob/master/src/main/java/com/dto/BlogDto.java), REST and MySQL |
+| [Engineering Portfolio](https://github.com/codewithdevanshh/devansh-portfolio) | Trace a change from a pull request to a Vite build. | [GitHub Actions](https://github.com/codewithdevanshh/devansh-portfolio/actions/workflows/build.yml), React and Vercel routing |
+| [iNotebook](https://github.com/codewithdevanshh/inotebook-mern) | Save a note, switch accounts and check which notes are visible. | [Ownership checks](https://github.com/codewithdevanshh/inotebook-mern/blob/main/backend/routes/notes.js), Express and MongoDB |
+| [Training Video Library](https://github.com/codewithdevanshh/training-video-library) | Reload a lesson and resume from the saved timestamp. | [Playback events](https://github.com/codewithdevanshh/training-video-library/blob/master/frontend/src/pages/VideoPage.js), API routing and persistence |
 
 ## Cloud and operations
 
-- **Working with** AWS EC2 and S3, SQL, Splunk, AppDynamics and CI/CD workflows.
-- **Practising** Linux administration, Bash and Python scripting, Docker, Jenkins and Terraform.
-- **Exploring** Kubernetes, Prometheus and Grafana.
+- **At work** I use Splunk and AppDynamics to investigate application behaviour, run SQL queries and work with AWS EC2, S3 and CI/CD pipelines.
+- **In practice** I’m learning Linux administration, Bash and Python scripting, Docker, Jenkins and Terraform.
+- **Next** I’m exploring Kubernetes and monitoring with Prometheus and Grafana.
 
-## More experiments
+## Smaller projects
 
-[Clothing Store](https://github.com/codewithdevanshh/clothingwebsite) explores shared cart state and mock APIs. [Image Gallery](https://github.com/codewithdevanshh/Image-Gallery-app) handles asynchronous photo search. [PassOP](https://github.com/codewithdevanshh/Password-Manager) compares browser and database storage using fictional credentials.
+- [Fashion Storefront](https://github.com/codewithdevanshh/fashion-storefront) — Filter a product catalogue and follow cart updates through Redux.
+- [Unsplash Photo Gallery](https://github.com/codewithdevanshh/unsplash-photo-gallery) — See how search results stay current when a query changes.
+- [Password Storage Demo](https://github.com/codewithdevanshh/password-storage-demo) — Compare browser storage with a MongoDB API using fictional credentials.
