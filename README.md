@@ -2,7 +2,7 @@
 
 **Cloud, DevOps & Software Engineering**
 
-I'm a Project Engineer at Wipro. I run CI/CD workflows for enterprise applications on AWS, test Spring Boot services before releases and use Splunk and AppDynamics to investigate production issues.
+I'm a Project Engineer at Wipro. I work on software delivery and reliability for enterprise applications running on AWS.
 
 [Portfolio](https://devanshbuilds.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/devanshhmishra/) · [GitHub](https://github.com/codewithdevanshh) · [Email](mailto:codewithdevanshh@gmail.com)
 
@@ -12,11 +12,10 @@ Cloud infrastructure · Software delivery · Automation · Application developme
 
 ## Technical capabilities
 
-| Area | Tools |
+| Context | Tools and work |
 | --- | --- |
-| Cloud & operations | AWS (EC2, S3), Linux, Splunk, AppDynamics |
-| Software delivery | Git, Azure Repos, GitHub Actions, CI/CD |
-| Development & automation | Java, Spring Boot, Python, SQL |
+| At Wipro | AWS (EC2, S3), Linux, SQL, Git and Azure Repos. I run CI/CD workflows, test Spring Boot releases and investigate issues with Splunk and AppDynamics. |
+| Personal and collaborative projects | Java and Spring Boot for REST APIs, React and Next.js for web applications, and GitHub Actions for automated checks. |
 
 ## Selected engineering projects
 
