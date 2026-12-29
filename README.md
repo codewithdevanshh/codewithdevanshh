@@ -19,7 +19,7 @@ Cloud infrastructure · Software delivery · Automation · Application developme
 
 ## Selected engineering projects
 
-**[Lunelle](https://lunelleskincare.vercel.app)** · Software development & CI/CD  
+**[Lunelle](https://lunelleskincare.vercel.app/home)** · Software development & CI/CD  
 A Next.js storefront with a restricted admin workspace. Each product size has its own SKU, price and stock count. GitHub Actions checks lint, TypeScript, 11 test scripts and the production build.
 
 **[Spring Boot REST API](https://github.com/codewithdevanshh/spring-boot-blog-api)** · Backend engineering  
