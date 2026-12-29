@@ -1,29 +1,33 @@
 # Devansh Mishra
 
-**Project Engineer at Wipro · Cloud & DevOps**
+**Cloud, DevOps & Software Engineering**
 
-I work with production logs, application monitoring and SQL. I’m building on that experience by learning how to automate builds, deploy services and troubleshoot them on Linux.
+I'm a Project Engineer at Wipro. I run CI/CD workflows for enterprise applications on AWS, test Spring Boot services before releases and use Splunk and AppDynamics to investigate production issues.
 
-[Portfolio code](https://github.com/codewithdevanshh/devansh-portfolio) · [LinkedIn](https://www.linkedin.com/in/devanshhmishra/) · [Email](mailto:codewithdevanshh@gmail.com)
+[Portfolio](https://devanshbuilds.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/devanshhmishra/) · [GitHub](https://github.com/codewithdevanshh) · [Email](mailto:codewithdevanshh@gmail.com)
 
-## Featured projects
+## Engineering focus
 
-| Project | What to try | Engineering focus |
-| --- | --- | --- |
-| [Spring Boot Blog API](https://github.com/codewithdevanshh/spring-boot-blog-api) | Create a post, attach a comment and try an invalid title. | [Request validation](https://github.com/codewithdevanshh/spring-boot-blog-api/blob/master/src/main/java/com/dto/BlogDto.java), REST and MySQL |
-| [Engineering Portfolio](https://github.com/codewithdevanshh/devansh-portfolio) | Trace a change from a pull request to a Vite build. | [GitHub Actions](https://github.com/codewithdevanshh/devansh-portfolio/actions/workflows/build.yml), React and Vercel routing |
-| [iNotebook](https://github.com/codewithdevanshh/inotebook-mern) | Save a note, switch accounts and check which notes are visible. | [Ownership checks](https://github.com/codewithdevanshh/inotebook-mern/blob/main/backend/routes/notes.js), Express and MongoDB |
-| [CrimeAlert](https://github.com/codewithdevanshh/crimealert-portal) | Follow a fictional report from map selection to an officer’s status update. | React, Leaflet, [Spring Security](https://github.com/codewithdevanshh/crimealert-portal/blob/main/Backend/src/main/java/com/config/SecurityConfig.java) and MySQL |
-| [Training Video Library](https://github.com/codewithdevanshh/training-video-library) | Reload a lesson and resume from the saved timestamp. | [Playback events](https://github.com/codewithdevanshh/training-video-library/blob/master/frontend/src/pages/VideoPage.js), API routing and persistence |
+Cloud infrastructure · Software delivery · Automation · Application development · Reliability
 
-## Cloud and operations
+## Technical capabilities
 
-- **At work** I use Splunk and AppDynamics to investigate application behaviour, run SQL queries and work with AWS EC2, S3 and CI/CD pipelines.
-- **In practice** I’m learning Linux administration, Bash and Python scripting, Docker, Jenkins and Terraform.
-- **Next** I’m exploring Kubernetes and monitoring with Prometheus and Grafana.
+| Area | Tools |
+| --- | --- |
+| Cloud & operations | AWS (EC2, S3), Linux, Splunk, AppDynamics |
+| Software delivery | Git, Azure Repos, GitHub Actions, CI/CD |
+| Development & automation | Java, Spring Boot, Python, SQL |
 
-## Smaller projects
+## Selected engineering projects
 
-- [Fashion Storefront](https://github.com/codewithdevanshh/fashion-storefront) — Filter a product catalogue and follow cart updates through Redux.
-- [Unsplash Photo Gallery](https://github.com/codewithdevanshh/unsplash-photo-gallery) — See how search results stay current when a query changes.
-- [Password Storage Demo](https://github.com/codewithdevanshh/password-storage-demo) — Compare browser storage with a MongoDB API using fictional credentials.
+**[Lunelle](https://lunelleskincare.vercel.app)** · Software development & CI/CD  
+A Next.js storefront with a restricted admin workspace. Each product size has its own SKU, price and stock count. GitHub Actions checks lint, TypeScript, 11 test scripts and the production build.
+
+**[Spring Boot REST API](https://github.com/codewithdevanshh/spring-boot-blog-api)** · Backend engineering  
+A Java and MySQL API for blog posts and comments. Follow a request from the controller through the service layer to persistence.
+
+**[CrimeAlert](https://github.com/codewithdevanshh/crimealert-portal)** · Test automation & reliability  
+A collaborative complaint tracker. [Automated checks](https://github.com/codewithdevanshh/crimealert-portal/actions/workflows/checks.yml) follow a complaint from citizen submission to officer resolution in Chrome against a MySQL database.
+
+**[Engineering portfolio](https://github.com/codewithdevanshh/devansh-portfolio)** · Software delivery & deployment  
+A multilingual React site built with Vite. GitHub Actions checks the build and Vercel hosts the [live site](https://devanshbuilds.vercel.app/en).
