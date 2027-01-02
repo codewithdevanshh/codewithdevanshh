@@ -14,7 +14,7 @@ Cloud software delivery · Observability · Incident response · Service recover
 
 | Context | Tools and work |
 | --- | --- |
-| At Wipro since March 2025 | AWS (EC2, S3), Linux, SQL, Git and Azure Repos. I run CI/CD workflows, test Spring Boot releases and investigate issues with Splunk and AppDynamics. |
+| At Wipro since March 2025 | AWS (EC2, S3), Linux, SQL, Git and Azure Repos. I run Jenkins CI/CD workflows, validate Spring Boot releases and investigate issues with Splunk and AppDynamics. |
 | Independent and collaborative projects | Python for reliability experiments, Docker and Kubernetes for isolated tests, Terraform for infrastructure as code (mock-provider tests), and Prometheus and Grafana for observability. GitHub Actions for automated release checks. |
 
 ## Selected engineering projects
@@ -22,7 +22,7 @@ Cloud software delivery · Observability · Incident response · Service recover
 The first three projects have private source repositories. Their public demos and engineering notes are open to visitors.
 
 **[ResilienceLab — Cloud-Native Reliability Engineering Lab](https://resilience-lab-site.vercel.app/)** · [SLOs and error budgets](https://resilience-lab-site.vercel.app/#slo) · [Recovery and rollback](https://resilience-lab-site.vercel.app/#recovery) · [Release checks](https://resilience-lab-site.vercel.app/#gates)  
-I use Python for fault injection to measure how services recover from dependency delays. Archived lab results show how automated release gates reject an unhealthy rollout and how Kubernetes rollback restores service.
+The Python-based lab measures service degradation and recovery through controlled dependency failures. The public investigation workspace presents archived experiments, SLO and error-budget calculations, release comparisons and evidence-backed Kubernetes recovery and rollback results. These are isolated lab measurements, not live production telemetry.
 
 **[Lunelle — E-commerce & Inventory Reliability Platform](https://lunelleskincare.vercel.app/home)**  
 Each size has its own SKU so staff can adjust stock independently. On a development branch, isolated PostgreSQL tests confirmed that concurrent retries deducted stock only once. Production CI checks the Supabase schema and tests guest browsing on the live site.
